@@ -1,5 +1,5 @@
 This wiki contains the documentation of the SDK.
 
-* [Getting started](/getting-started)
-* [Accounts](/accounts)
-* [Operations](/operations)
+* [Getting started](Getting-started)
+* [Accounts](Accounts)
+* [Operations](Operations)
